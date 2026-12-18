@@ -1,0 +1,4 @@
+# Same line endings everywhere, so tests and checksums agree on every system.
+* text=auto eol=lf
+*.png binary
+*.onnx binary
